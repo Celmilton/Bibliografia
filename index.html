@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bibliografia de Celmilton</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f4f7f6;
+      --card:#ffffff;
+      --green:#16a34a; /* principal */
+      --green-dark:#0f7a36;
+      --red:#ef4444; /* acento */
+      --muted:#6b7280;
+      --glass: rgba(255,255,255,0.65);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,var(--bg),#ffffff 40%);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:3rem;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:2rem;
+      align-items:start;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:1.6rem;
+      box-shadow: 0 6px 24px rgba(15,23,42,0.08);
+    }
+
+    header.profile{
+      display:flex;
+      gap:1rem;
+      align-items:center;
+      margin-bottom:0.6rem;
+    }
+
+    .avatar{
+      width:84px;
+      height:84px;
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:20px;
+      color:white;
+      background:linear-gradient(135deg,var(--green),var(--green-dark));
+      box-shadow: 0 6px 18px rgba(22,163,74,0.18);
+    }
+
+    h1{
+      margin:0;
+      font-size:1.25rem;
+      color:var(--green-dark);
+    }
+    .meta{ font-size:0.9rem; color:var(--muted) }
+
+    .summary{ margin-top:1rem; line-height:1.6; color:#0b1220; }
+    .section-title{ margin:1.1rem 0 0.4rem; font-weight:600; color:var(--green-dark); }
+
+    ul.clean{ padding-left:1rem; margin:0; color:#0b1220 }
+    ul.clean li{ margin:0.45rem 0; }
+
+    aside .card{ position:sticky; top:3rem; }
+    .contact a{ color:var(--green); text-decoration:none; font-weight:600 }
+    .skill-chip{
+      display:inline-block;
+      background:linear-gradient(90deg, rgba(22,163,74,0.08), rgba(255,255,255,0.02));
+      color:var(--green-dark);
+      border:1px solid rgba(22,163,74,0.12);
+      padding:0.35rem 0.6rem;
+      border-radius:999px;
+      font-size:0.85rem;
+      margin:0.25rem 0.25rem 0 0;
+    }
+
+    .cta{
+      display:inline-flex;
+      gap:0.5rem;
+      align-items:center;
+      margin-top:1rem;
+    }
+    .btn{
+      background:var(--green);
+      color:white;
+      border:none;
+      padding:0.6rem 0.9rem;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+      box-shadow:0 8px 20px rgba(6,95,70,0.08);
+    }
+    .btn.secondary{
+      background:transparent;
+      color:var(--green-dark);
+      border:1px solid rgba(6,95,70,0.09);
+      font-weight:600;
+    }
+    .accent{
+      color:var(--red);
+      font-weight:700;
+    }
+
+    /* responsivo */
+    @media (max-width:900px){
+      .container{ grid-template-columns:1fr; padding:0 1rem }
+      aside .card{ position:static }
+    }
+  </style>
+</head>
+
+<body>
+ 
+
+  <section class="container">
+    <main class="card">
+      <header class="profile">
+        <div class="avatar">CT</div>
+        <div>
+          <h1>Celmilton Teixeira Boa Morte</h1>
+          <div class="meta">São Tomé and Príncipe · celmiltonboamorte@gmail.com · +239 988 8833</div>
+        </div>
+      </header>
+
+      <p class="summary">
+        Sou <strong>Celmilton Teixeira Boa Morte</strong>, 24 anos, licenciado em Matemática e Ciência da Computação
+        pela Peoples’ Friendship University of Russia (2024). Fluente em Português, Inglês e Russo. Busco avançar para mestrado em
+        Data Science, Inteligência Artificial ou Cibersegurança, com foco em impacto tecnológico internacional.
+      </p>
+
+      <h4 class="section-title">Resumo de atuação</h4>
+      <p class="summary">
+        Desde set/2024 trabalho no INSS (GTEA) com análise de dados financeiros, preparação de relatórios e suporte técnico.
+        Desde jun/2025 faço estágio remoto na Sintaxy (Cabo Verde) desenvolvendo dashboards e indicadores (Superset) para plataformas como GO.cv e EmpresasExcelencia.cv.
+        Dou aulas particulares de matemática com material próprio.
+      </p>
+
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem;">
+        <div style="flex:1 1 220px;">
+          <h4 class="section-title">Formação</h4>
+          <ul class="clean">
+            <li>Peoples’ Friendship University of Russia — Bacharelado em Matemática e Ciência da Computação (2024)</li>
+          </ul>
+        </div>
+
+        <div style="flex:1 1 220px;">
+          <h4 class="section-title">Experiência</h4>
+          <ul class="clean">
+            <li><strong>Sintaxy</strong> — Analista de Dados (Jun 2025 - Presente)</li>
+            <li><strong>INSS (GTEA)</strong> — Estagiário (Set 2024 - Presente)</li>
+            <li><strong>Aulas Particulares</strong> — Tutor de Matemática (Set 2024 - Presente)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:1.2rem;">
+        <h4 class="section-title">Competências</h4>
+        <div>
+          <span class="skill-chip">SQL</span>
+          <span class="skill-chip">MySQL</span>
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">Matemática Aplicada</span>
+          <span class="skill-chip">Análise Estatística</span>
+        </div>
+      </div>
+
+    </main>
+
+    <aside class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div style="font-weight:700;color:var(--green-dark)">Contato</div>
+          <div class="meta" style="margin-top:0.25rem">Palha, nº 033C — São Tomé</div>
+        </div>
+        <div style="text-align:right">
+          <div class="meta">24 anos</div>
+          <div style="margin-top:0.25rem;"><span class="accent">Dispo.</span></div>
+        </div>
+      </div>
+
+      <div style="margin-top:1rem" class="contact">
+        <div style="margin-bottom:0.6rem"><a href="mailto:celmiltonboamorte@gmail.com">celmiltonboamorte@gmail.com</a></div>
+        <div><a href="tel:+2399888833">+239 988 8833</a></div>
+      </div>
+
+      <div style="margin-top:1rem">
+        <h4 class="section-title">Objetivo</h4>
+        <p class="meta" style="margin:0.25rem 0 0">Mestrado em Data Science / IA / Cibersegurança — contribuir com soluções analíticas e tecnológicas.</p>
+      </div>
+
+      <div class="cta">
+        <button class="btn" onclick="window.print()">Imprimir CV</button>
+        <button class="btn secondary" onclick="alert('Contato: celmiltonboamorte@gmail.com')">Contactar</button>
+      </div>
+    </aside>
+  </section>
+
+  <script>
+    // pequeno helper para demonstração
+    document.querySelectorAll('.skill-chip').forEach((el,i)=>{
+      el.style.opacity = 0;
+      setTimeout(()=> el.style.transition='opacity 320ms ease', 100);
+      setTimeout(()=> el.style.opacity = 1, 200 + i*80);
+    });
+  </script>
+</body>
+</html>
